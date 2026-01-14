@@ -1,0 +1,3 @@
+[submodule "windows_sdk_data"]
+	path = windows_sdk_data
+	url = https://github.com/ohjeongwook/windows_sdk_data
