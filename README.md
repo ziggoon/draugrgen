@@ -2,7 +2,7 @@
 > draugrgen is a simple python script to help with the creation of hook functions for use within draugr / crystal palace
 
 ## background
-(crystal palace)[https://tradecraftgarden.org/index.html] has capabilities to perform function hooking to redirect DFR calls to a user-defined function. one of the main applications for this is call stack spoofing, as crystal palace loaders will often run from unbacked memory. (draugr)[https://github.com/NtDallas/Draugr] is a call stack spoofing implementation which requires a specific function definition format to setup arguments which are passed to an assembly stub. generating the function definitions is a very manual task and who wants to be searching through msdn?
+[crystal palace](https://tradecraftgarden.org/index.html) has capabilities to perform function hooking to redirect DFR calls to a user-defined function. one of the main applications for this is call stack spoofing, as crystal palace loaders will often run from unbacked memory. [draugr](https://github.com/NtDallas/Draugr) is a call stack spoofing implementation which requires a specific function definition format to setup arguments which are passed to an assembly stub. generating the function definitions is a very manual task and who wants to be searching through msdn?
 
 example draugr function and DFR definition for hooked function:
 ```
@@ -38,9 +38,11 @@ x64:
 ```
 
 ## usage
-`git clone https://github.com/ziggoon/draugrgen --recurse-submodules`
-`cd draugrgen`
-`python gen.py -f WinHttpOpen,WinHttpOpenRequest -d WinHttp`
+```
+git clone https://github.com/ziggoon/draugrgen --recurse-submodules
+cd draugrgen
+python gen.py -f WinHttpOpen,WinHttpOpenRequest -d WinHttp
+```
 
 ## help
 ```
