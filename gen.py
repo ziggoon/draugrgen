@@ -58,7 +58,7 @@ WINBASEAPI {return_type} WINAPI _{func_name}({args_str}) {{
     FUNCTION_CALL call = {{0}};
 
     call.function = (PVOID)({dfr_name});
-    call.nargs = {len(args_formatted)};
+    call.argc = {len(args_formatted)};
 
     {spoofed_args}
 
