@@ -43,6 +43,8 @@ def generate_function_stub(func_name: str, dll: str, return_type: str, args: lis
         if isinstance(arg['type'], dict):
             arg_type = arg['type'].get('type', 'void*')
             arg_name = arg.get('name') or arg['type'].get('name', 'unnamed')
+            # Nested type structure indicates a pointer
+            arg_type = f"{arg_type}*"
         else:
             arg_type = arg.get('type', 'void*')
             arg_name = arg.get('name', 'unnamed')
